@@ -25,10 +25,11 @@ const NAV = [
 ];
 
 const SKILLS: { icon: LucideIcon; title: string; tags: string[] }[] = [
- { icon: Code, title: "Frontend", tags: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS"] },
- { icon: Server, title: "Backend", tags: ["Node.js", "NestJS", "PHP", "REST APIs", "Prisma"] },
+ { icon: Code, title: "Frontend & Mobile", tags: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "React Native", "Tailwind CSS"] },
+ { icon: Server, title: "Backend & APIs", tags: ["Node.js", "Express.js", "NestJS", "PHP", "REST APIs", "Prisma"] },
  { icon: Database, title: "Database", tags: ["PostgreSQL", "MySQL", "MongoDB"] },
- { icon: Wrench, title: "Tools", tags: ["Git", "GitHub", "WebStorm", "VS Code", "Android Studio", "Figma"] },
+ { icon: Activity, title: "State Management & Data Analysis", tags: ["Redux Toolkit", "RTK Query", "Python", "Pandas", "Scikit-learn"] },
+ { icon: Wrench, title: "Tools", tags: ["Git", "GitHub", "WebStorm", "VS Code", "Android Studio", "Figma", "Swagger"] },
 ];
 
 const PROCESS = [
@@ -43,10 +44,36 @@ const PROJECTS: {
  icon: LucideIcon; tone: string; img: string; title: string; cat: string; tags: string[]; desc: string; href: string;
 }[] = [
  {
+  icon: Activity, tone: "tone-c", img: "/projects/intelligent-bakery-dashboard.png",
+  title: "Intelligent Multi-Branch Bakery Management System", cat: "APPROVED INDIVIDUAL PROJECT · DESIGN PHASE",
+  tags: ["React.js", "Node.js", "PostgreSQL", "Python", "FastAPI"],
+  desc: "An approved 12-month individual project currently in the design phase. Designing a centralized multi-branch bakery platform with decision-support workflows for demand forecasting, inventory transfers, procurement, production and order feasibility. Dashboard image is a visual design concept, not a screenshot of a working system.",
+  href: "https://github.com/SenayaMendis/intelligent-bakery-management-system",
+ },
+ {
+  icon: Smartphone, tone: "tone-b", img: "/projects/Scoreline-Mobile%20App.png",
+  title: "Scoreline – Sports Discovery Mobile Application", cat: "MOBILE APPLICATION",
+  tags: ["React Native", "TypeScript", "Redux Toolkit", "RTK Query"],
+  desc: "Developed a React Native sports discovery app using TypeScript and the ESPN API to display football match information, event details and favourites. Includes authentication, secure token storage, persistent favourites, pull-to-refresh and client-side batch infinite scrolling.",
+  href: "https://github.com/SenayaMendis/Scoreline",
+ },
+ {
   icon: Calendar, tone: "tone-a", img: "/projects/reservation-system.png",
   title: "Boarding Management System", cat: "FULL STACK",
   tags: ["MongoDB", "Express.js", "React", "Node.js"],
-  desc: "Developed a MERN-stack reservation system with an interactive calendar, data filtering, and report generation with downloadable output.", href: GITHUB,
+  desc: "Developed a MERN-stack boarding reservation system with availability checking, booking restrictions, an admin dashboard, automated email notifications and report generation.", href: GITHUB,
+ },
+ {
+  icon: Rocket, tone: "tone-b", img: "/projects/octwave-frontend.png",
+  title: "Octwave 3.0", cat: "FRONTEND",
+  tags: ["React", "Vite", "Tailwind CSS"],
+  desc: "Built the frontend for IEEE IAS's undergraduate AI/ML competition site, with animated hero text, a starfield canvas and a live countdown.", href: GITHUB,
+ },
+ {
+  icon: Server, tone: "tone-c", img: "/projects/server-room-monitoring.png",
+  title: "Server Room Monitoring Dashboard", cat: "FRONTEND",
+  tags: ["HTML", "CSS", "JavaScript"],
+  desc: "Designed the frontend for a live sensor dashboard tracking server status, UPS, temperature, humidity, VOC and CO2 levels for the Faculty of IT.", href: GITHUB,
  },
  {
   icon: BookOpen, tone: "tone-d", img: "/projects/mindink-app.png",
@@ -65,18 +92,6 @@ const PROJECTS: {
   title: "SenVibe Cafe", cat: "UI/UX",
   tags: ["Figma"],
   desc: "Designed a user-friendly, clean and modern mobile app interface for a coffee shop, with simple navigation across a 15-screen UI kit.", href: GITHUB,
- },
- {
-  icon: Rocket, tone: "tone-b", img: "/projects/octwave-frontend.png",
-  title: "Octwave 3.0", cat: "FRONTEND",
-  tags: ["React", "Vite", "Tailwind CSS"],
-  desc: "Built the frontend for IEEE IAS's undergraduate AI/ML competition site, with animated hero text, a starfield canvas and a live countdown.", href: GITHUB,
- },
- {
-  icon: Server, tone: "tone-c", img: "/projects/server-room-monitoring.png",
-  title: "Server Room Monitoring Dashboard", cat: "FRONTEND",
-  tags: ["HTML", "CSS", "JavaScript"],
-  desc: "Designed the frontend for a live sensor dashboard tracking server status, UPS, temperature, humidity, VOC and CO2 levels for the Faculty of IT.", href: GITHUB,
  },
 ];
 
@@ -235,8 +250,9 @@ export default function Home() {
          <b>Full-Stack Developer</b>
         </h2>
         <p className="lead">
-         A full-stack developer with hands-on experience in React, Next.js, NestJS and
-         PostgreSQL, building modern web applications that solve real-world problems.
+         An IT & Management undergraduate with hands-on experience building full-stack web
+         and mobile applications using React, Next.js, React Native, Node.js, NestJS and
+         PostgreSQL.
         </p>
         <div className="actions">
          <a className="btn btn-primary" href="#projects">
@@ -278,12 +294,13 @@ export default function Home() {
         <div className="card about-card reveal">
          <p>
           A third-year Information Technology and Management undergraduate at the University of
-          Moratuwa. Enjoys building web applications, working with backend systems and databases,
-          and turning ideas into practical software solutions.
+          Moratuwa with hands-on experience in full-stack web and mobile application development.
+          Interested in building responsive interfaces, REST APIs and database-driven applications.
          </p>
          <p>
-          Building full-stack skills through university projects, hands-on development and
-          continuous learning.
+          Developing practical software engineering skills through academic projects, team
+          collaboration and continuous learning, including an approved individual project currently
+          in the design phase.
          </p>
          <p className="objective">
           To obtain a software engineering internship where full-stack development skills and
@@ -364,9 +381,9 @@ export default function Home() {
           <h2 className="title"><span className="grad">Ryzera POS</span></h2>
           <p style={{ fontWeight: 600, marginBottom: 12 }}>Enterprise Point of Sale &amp; Inventory Management</p>
           <p className="muted">
-           Developed a full-stack POS system with an inventory management module, building REST
-           APIs and database operations with NestJS, Prisma and PostgreSQL, and a responsive
-           interface with React and Next.js.
+           Contributed to a team-based enterprise POS system, focusing on its Inventory Management
+           module. Built REST API functionality and database operations with NestJS, Prisma and
+           PostgreSQL, alongside responsive interfaces using React and Next.js.
           </p>
           <div className="tags">
            {["Next.js", "React", "NestJS", "TypeScript", "PostgreSQL", "Prisma", "Turborepo", "pnpm", "Swagger"].map((t) => (
