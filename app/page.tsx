@@ -511,7 +511,7 @@ export default function Home() {
           <div className="tl-item">
            <small>SCHOOL</small>
            <h4>St. Joseph&apos;s Girls&apos; School, Nugegoda</h4>
-           <p>Completed secondary education</p>
+           <p>Completed secondary education ( English Medium)</p>
           </div>
          </div>
 
@@ -531,6 +531,7 @@ export default function Home() {
          <h3 className="sec"><span className="ico"><Award size={22} /></span>Extra-Curricular Activities</h3>
          <ul className="list-dots">
           <li>Served as Senior Prefect at St. Joseph&apos;s Girls&apos; School, Nugegoda</li>
+          <li>Successfully passed the Dhamma School Final Examination</li>
           <li>Member of the school English literary association</li>
           <li>Member of the college swimming squad</li>
          </ul>
